@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Chamba - Tu próxima chamba está a un toque",
+  title: "Chamba — Encontrá trabajo o ayuda cerca tuyo",
   description:
-    "Conectamos trabajadores con empleadores para tareas del día a día. Rápido, confiable, cerca de ti. Disponible para iOS y Android.",
+    "Chamba conecta trabajadores y empleadores para trabajos del día a día: limpieza, mudanzas, plomería y más. Publicá tareas, recibí postulantes verificados y pagá de forma segura. Disponible en Argentina.",
   keywords: [
     "chamba",
     "trabajo",
@@ -21,11 +21,15 @@ export const metadata: Metadata = {
     "app",
     "trabajadores",
     "empleadores",
+    "changas",
+    "trabajo cerca",
+    "buscar trabajo",
+    "contratar trabajadores",
   ],
   openGraph: {
-    title: "Chamba - Tu próxima chamba está a un toque",
+    title: "Chamba — Encontrá trabajo o ayuda cerca tuyo",
     description:
-      "Conectamos trabajadores con empleadores para tareas del día a día.",
+      "Conectamos trabajadores y empleadores para trabajos del día a día. Rápido, confiable, cerca de vos.",
     type: "website",
     locale: "es_AR",
   },

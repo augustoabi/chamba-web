@@ -215,7 +215,7 @@ export default function HowItWorks() {
                 className="hiw-step min-h-[40vh] lg:min-h-[70vh] flex items-center"
               >
                 <div className={`space-y-4 transition-opacity duration-500 ${activeStep === i ? 'opacity-100' : 'lg:opacity-30'}`}>
-                  <span className="text-7xl font-bold text-primary-300 lg:text-primary-100">
+                  <span className="text-7xl font-bold text-primary-300">
                     {step.number}
                   </span>
                   <div className="flex items-center gap-3">

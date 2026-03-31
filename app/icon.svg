@@ -1,0 +1,5 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 115 200 L 115 165 Q 115 145 135 145 L 377 145 Q 397 145 397 165 L 397 200" fill="none" stroke="#d46211" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="330" font-size="130" font-family="system-ui, -apple-system, sans-serif" font-weight="400" fill="#d46211" text-anchor="middle" letter-spacing="-2">chamba</text>
+  <path d="M 115 370 L 115 405 Q 115 425 135 425 L 377 425 Q 397 425 397 405 L 397 370" fill="none" stroke="#d46211" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
